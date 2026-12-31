@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yashraj Gurejani — First-Year CS & AI Student at Bosscoder School of Technology and Founder at Veyro. Building web and AI applications in Bengaluru.">
+  <title>Yashraj Gurejani — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Yashraj Gurejani home">
+        <span class="brand-mark" aria-hidden="true">YG</span>
+        <span class="brand-name">Yashraj Gurejani</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="menu-line" aria-hidden="true"></span>
+        <span class="menu-line" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#beyond">Beyond Code</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow">Bengaluru, India</p>
+          <h1 id="hero-title" class="hero-title">Yashraj Gurejani</h1>
+          <p class="hero-tagline">
+            First-Year CS &amp; AI Student at Bosscoder School of Technology
+            <span class="divider" aria-hidden="true">|</span>
+            Founder at Veyro
+          </p>
+          <p class="hero-intro">
+            Building clean web and AI applications, editing visual stories, and exploring computer vision. Based in Bengaluru.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-media" data-reveal>
+          <figure class="portrait-frame" id="portrait-frame">
+            <img
+              src="profile.jpg"
+              alt="Portrait of Yashraj Gurejani"
+              class="portrait-img"
+              id="portrait-img"
+              width="480"
+              height="600"
+            >
+            <div class="portrait-fallback" id="portrait-fallback" aria-hidden="true">
+              <span class="fallback-monogram">YG</span>
+              <span class="fallback-caption">Yashraj Gurejani</span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Bento Grid -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-kicker">Selected Work</p>
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-bento">
+          <article class="bento-card project-card project-card--featured" data-reveal>
+            <div class="project-preview project-preview--bridgespeak" aria-hidden="true">
+              <div class="preview-inner">
+                <span class="preview-tag">Computer Vision</span>
+                <div class="preview-visual">
+                  <span class="preview-glyph">Sign &rarr; Speech</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3 class="project-title">BridgeSpeak</h3>
+                <span class="project-badge">Web App</span>
+              </div>
+              <p class="project-description">
+                Real-time computer-vision web app translating hand gestures and sign language into written text and spoken audio via webcam.
+              </p>
+              <a
+                href="https://bridgespeak.ai.studio"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>Visit BridgeSpeak</span>
+                <svg class="arrow-icon" viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="bento-card project-card" data-reveal>
+            <div class="project-preview project-preview--ayushman" aria-hidden="true">
+              <div class="preview-inner">
+                <span class="preview-tag">SIH 2026</span>
+                <div class="preview-visual">
+                  <span class="preview-glyph">Cognitive Care</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3 class="project-title">Ayushman</h3>
+                <span class="project-badge">AI Platform</span>
+              </div>
+              <p class="project-description">
+                AI-enabled cognitive gaming and daily routine assistance platform for elderly dementia patients (built for Smart India Hackathon 2026).
+              </p>
+              <a
+                href="https://ayushman.ai.studio"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>Visit Ayushman</span>
+                <svg class="arrow-icon" viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="bento-card project-card" data-reveal>
+            <div class="project-preview project-preview--veyro" aria-hidden="true">
+              <div class="preview-inner">
+                <span class="preview-tag">Creative Agency</span>
+                <div class="preview-visual">
+                  <span class="preview-glyph">Veyro Studio</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3 class="project-title">Veyro</h3>
+                <span class="project-badge">Founder</span>
+              </div>
+              <p class="project-description">
+                Freelancing agency offering video editing, graphic design, and audio editing services.
+              </p>
+              <a
+                href="https://veyro-freelance-1.preview.emergentagent.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>Visit Veyro</span>
+                <svg class="arrow-icon" viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Craft Bento Section -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-kicker">Capabilities</p>
+          <h2 id="skills-heading" class="section-title">Skills &amp; Craft</h2>
+        </div>
+
+        <div class="skills-bento">
+          <article class="bento-card skills-card skills-card--technical" data-reveal>
+            <h3 class="card-heading">Technical</h3>
+            <ul class="skill-list">
+              <li class="skill-item" data-skill-level="70">
+                <div class="skill-row">
+                  <span class="skill-name">HTML</span>
+                  <span class="skill-value">70%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-label="HTML proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-level="40">
+                <div class="skill-row">
+                  <span class="skill-name">CSS</span>
+                  <span class="skill-value">40%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-label="CSS proficiency" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-level="40">
+                <div class="skill-row">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-value">40%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-label="Java proficiency" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-level="40">
+                <div class="skill-row">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-value">40%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-label="Python proficiency" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-level="70">
+                <div class="skill-row">
+                  <span class="skill-name">Video &amp; Audio Editing</span>
+                  <span class="skill-value">70%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-label="Video and Audio Editing proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill"></div>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <div class="skills-side">
+            <article class="bento-card skills-card" data-reveal>
+              <h3 class="card-heading">Languages</h3>
+              <div class="detail-group">
+                <div class="detail-row">
+                  <span class="detail-label">English</span>
+                  <span class="detail-pill">Fluent</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Hindi</span>
+                  <span class="detail-pill">Fluent</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="bento-card skills-card" data-reveal>
+              <h3 class="card-heading">Collaboration</h3>
+              <div class="collab-metric">
+                <span class="collab-title">Teamwork</span>
+                <span class="collab-years">2 yrs</span>
+              </div>
+              <p class="collab-note">
+                Leading student product teams, council initiatives, and client media workflows.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Honors Timeline -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-kicker">Background</p>
+          <h2 id="education-heading" class="section-title">Education &amp; Honors</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="bento-card timeline-card" data-reveal>
+            <h3 class="card-heading">Education</h3>
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-content">
+                  <span class="timeline-period">2026–2030</span>
+                  <h4 class="timeline-title">Bosscoder School of Technology</h4>
+                  <p class="timeline-subtitle">CS &amp; AI</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-content">
+                  <span class="timeline-period">Class of 2026</span>
+                  <h4 class="timeline-title">Rukmani Birla Modern High School</h4>
+                  <p class="timeline-subtitle">Science &amp; Mathematics</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <article class="bento-card honors-card" data-reveal>
+            <h3 class="card-heading">Honors &amp; Leadership</h3>
+            <ul class="honors-list">
+              <li class="honor-item">
+                <span class="honor-marker" aria-hidden="true"></span>
+                <span>Team Leader for Team Ayushmaan (Smart India Hackathon 2026)</span>
+              </li>
+              <li class="honor-item">
+                <span class="honor-marker" aria-hidden="true"></span>
+                <span>High School Council IT Head</span>
+              </li>
+              <li class="honor-item">
+                <span class="honor-marker" aria-hidden="true"></span>
+                <span>2nd Place in Inter-House Documentary Making</span>
+              </li>
+              <li class="honor-item">
+                <span class="honor-marker" aria-hidden="true"></span>
+                <span>Digital Excellence Award (2024–25)</span>
+              </li>
+              <li class="honor-item">
+                <span class="honor-marker" aria-hidden="true"></span>
+                <span>Business Conclave 2022 Winner</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond Code / Hobbies -->
+    <section id="beyond" class="section section--compact" aria-labelledby="beyond-heading">
+      <div class="container">
+        <div class="bento-card beyond-card" data-reveal>
+          <div class="beyond-header">
+            <p class="section-kicker">Beyond Code</p>
+            <h2 id="beyond-heading" class="beyond-title">Off the keyboard</h2>
+          </div>
+          <ul class="hobby-tags" aria-label="Hobbies and interests">
+            <li class="hobby-pill">Cricket</li>
+            <li class="hobby-pill">Photography</li>
+            <li class="hobby-pill">Video Editing</li>
+            <li class="hobby-pill">Gaming</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="bento-card contact-card" data-reveal>
+          <div class="contact-copy">
+            <p class="section-kicker">Get in Touch</p>
+            <h2 id="contact-heading" class="contact-title">Let’s build something thoughtful.</h2>
+            <p class="contact-subtitle">
+              Open to software &amp; AI collaborations, computer vision projects, and creative media work.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-row">
+              <a href="mailto:yashrajgurejani@gmail.com" class="email-address">
+                yashrajgurejani@gmail.com
+              </a>
+              <button
+                type="button"
+                class="btn btn-primary btn-copy"
+                id="copy-email-btn"
+                data-email="yashrajgurejani@gmail.com"
+              >
+                Copy Email
+              </button>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/yashrajgurejani-hue"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary social-btn"
+              >
+                <span>GitHub</span>
+                <svg class="arrow-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/yashraj-gurejani-3a68a340b"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary social-btn"
+              >
+                <span>LinkedIn</span>
+                <svg class="arrow-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">&copy; 2026 Yashraj Gurejani</p>
+      <a href="#top" class="back-to-top">Back to top</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    Email copied to clipboard
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
